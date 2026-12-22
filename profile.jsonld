@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://github.com/Iluminanti#profile",
+      "url": "https://github.com/Iluminanti",
+      "name": "Marko Polášek (Iluminanti)",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://github.com/Iluminanti#marko"
+      },
+      "mentions": [
+        {
+          "@id": "https://github.com/Iluminanti#personal-projects"
+        }
+      ],
+      "encodingFormat": "text/html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://github.com/Iluminanti#marko",
+      "name": "Marko Polášek",
+      "givenName": "Marko",
+      "familyName": "Polášek",
+      "alternateName": [
+        "Marko Polasek",
+        "Iluminanti"
+      ],
+      "url": "https://github.com/Iluminanti",
+      "jobTitle": "Photography & Technical Research",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "KHS",
+        "url": "https://khs.agency/"
+      },
+      "knowsAbout": [
+        "Photography",
+        "Lighting",
+        "Composition",
+        "Visual production",
+        "Technical research",
+        "Colour management",
+        "Communication design",
+        "Desktop publishing (DTP)",
+        "Print production",
+        "Page layout",
+        "Visual hierarchy",
+        "Typography",
+        "Interface design",
+        "Interaction design",
+        "Prototyping",
+        "Home automation",
+        "Voice interfaces",
+        "AI-assisted development"
+      ],
+      "description": "Marko Polášek works in photography and technical research at KHS. His contributions to communication design include desktop publishing for product catalogues. He brings the same attention to composition, typography and visual hierarchy to his personal experiments with interactive displays and voice interfaces."
+    },
+    {
+      "@type": "Collection",
+      "@id": "https://github.com/Iluminanti#personal-projects",
+      "name": "LCARS, LUNA and COM BADGE",
+      "creator": {
+        "@id": "https://github.com/Iluminanti#marko"
+      },
+      "description": "Personal experiments in home automation and interface design. Marko sets functional requirements and tests prototypes on his devices. The projects work independently. Stable frames and text positions let the eye follow changing information across a wall display, a voice interface and a watch.",
+      "hasPart": [
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public#project"
+        },
+        {
+          "@id": "https://github.com/Iluminanti/luna-voice-skin-public#project"
+        },
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public/blob/main/docs/com-badge.md#project"
+        }
+      ],
+      "creditText": "System concept, interface design and visual direction by Marko Polasek (Iluminanti). Implementation assisted by OpenAI Codex."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/Iluminanti/lcars-dashboard-public#project",
+      "name": "LCARS",
+      "url": "https://github.com/Iluminanti/lcars-dashboard-public",
+      "creator": {
+        "@id": "https://github.com/Iluminanti#marko"
+      },
+      "description": "Home Assistant dashboard for a wall-mounted Xiaomi Redmi Pad. The public example uses anonymized data.",
+      "mentions": [
+        {
+          "@id": "https://github.com/Iluminanti/luna-voice-skin-public#project"
+        },
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public/blob/main/docs/com-badge.md#project"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://github.com/Iluminanti#personal-projects"
+      },
+      "codeRepository": "https://github.com/Iluminanti/lcars-dashboard-public"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/Iluminanti/luna-voice-skin-public#project",
+      "name": "LUNA Voice Skin",
+      "url": "https://github.com/Iluminanti/luna-voice-skin-public",
+      "creator": {
+        "@id": "https://github.com/Iluminanti#marko"
+      },
+      "description": "Kiosk Satellite voice interface for Android. It can run independently of the LCARS dashboard.",
+      "mentions": [
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public#project"
+        },
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public/blob/main/docs/com-badge.md#project"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://github.com/Iluminanti#personal-projects"
+      },
+      "codeRepository": "https://github.com/Iluminanti/luna-voice-skin-public",
+      "alternateName": "LUNA"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://github.com/Iluminanti/lcars-dashboard-public/blob/main/docs/com-badge.md#project",
+      "name": "COM BADGE",
+      "url": "https://github.com/Iluminanti/lcars-dashboard-public/blob/main/docs/com-badge.md",
+      "creator": {
+        "@id": "https://github.com/Iluminanti#marko"
+      },
+      "description": "Apple Watch Ultra 2 Photos face design and portable layout guide. The instruments are illustrations. The clock and Assist complication are supplied by watchOS.",
+      "mentions": [
+        {
+          "@id": "https://github.com/Iluminanti/lcars-dashboard-public#project"
+        },
+        {
+          "@id": "https://github.com/Iluminanti/luna-voice-skin-public#project"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://github.com/Iluminanti#personal-projects"
+      }
+    }
+  ]
+}

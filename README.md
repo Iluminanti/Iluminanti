@@ -1,4 +1,4 @@
-# Hi, I’m Marko Polasek 🖖
+# Hi, I’m Marko 🖖
 
 I work in **Photography & Technical Research** at [KHS.agency](https://khs.agency/), where our team works on communication design projects.
 
